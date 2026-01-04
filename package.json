@@ -1,0 +1,21 @@
+{
+  "name": "spiderverse-theme",
+  "displayName": "SpiderVerse-Theme",
+  "description": "A Theme inspired by the spiderverse and mostly by gwen and miles",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "SpiderVerse Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/SpiderVerse Theme-color-theme.json"
+      }
+    ]
+  }
+}
